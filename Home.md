@@ -1,4 +1,4 @@
 Welcome to the initialoj wiki!
 
-[[API docs]](API 문서)
+[[API 문서|API docs]]
 
