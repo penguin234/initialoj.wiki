@@ -8,8 +8,8 @@ X
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| 문제번호 | Int | O | 묶어서 리스트로 |
-| 문제제목 | String | O | 묶어서 리스트로 |
+| proNum | Int | O | 묶어서 리스트로 |
+| proTitle | String | O | 묶어서 리스트로 |
 
 
 ## One Problem
@@ -24,8 +24,9 @@ X
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| 문제설명 | Object | O | 문제설명 |
-| 입력예시 | String | X | 입력예시 |
+| proDesc | Object | O | 문제설명 |
+| inputEx | String | X | 입력예시 묶어서 리스트로 |
+| outputEx | String | X | 출력예시 묶어서 리스트로 |
 
 
 ## Judge
@@ -34,11 +35,13 @@ X
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| 문제번호 | Int | O | 문제번호 |
-| 코드 | String | O | 코드 |
+| proNum | Int | O | 문제번호 |
+| langtype | Int | O | 제출언어 |
+| code | String | O | 코드 |
 
 ### response
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| 체점결과 | Int | O | 맞았나/틀렸나/컴파일에러/등등 |
+| result | Bool | O | 맞았나? |
+| resultDesc | Int | X | 틀린이유 |
