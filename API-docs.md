@@ -13,6 +13,7 @@ X
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
+| problems | list | O | 밑의 두개를 묶은 리스트 |
 | proNum | Int | O | 묶어서 리스트로 |
 | proTitle | String | O | 묶어서 리스트로 |
 
