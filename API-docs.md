@@ -21,7 +21,7 @@ X
 
 ### url
 
-[GET] 
+[GET]  
 ~/<problem_id>
 
 ### request
