@@ -31,6 +31,7 @@ X
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
 | proDesc | Object | O | 문제설명 |
+| testCases | list | O | 밑의 두개를 묶은 리스트 |
 | inputEx | String | X | 입력예시 묶어서 리스트로 |
 | outputEx | String | X | 출력예시 묶어서 리스트로 |
 
