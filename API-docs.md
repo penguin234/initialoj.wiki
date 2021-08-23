@@ -2,7 +2,7 @@
 
 ### url
 
-[GET]
+[GET]  
 ~/problems
 
 ### request
@@ -21,7 +21,7 @@ X
 
 ### url
 
-[GET]
+[GET] 
 ~/<problem_id>
 
 ### request
@@ -39,7 +39,7 @@ X
 
 ### url
 
-[POST]
+[POST]  
 ~/judge
 
 ### request
