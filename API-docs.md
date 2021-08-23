@@ -1,5 +1,10 @@
 ## List Problems
 
+### url
+
+[GET]
+~/problems
+
 ### request
 
 X
@@ -16,6 +21,7 @@ X
 
 ### url
 
+[GET]
 ~/<problem_id>
 
 ### request
@@ -30,6 +36,11 @@ X
 
 
 ## Judge
+
+### url
+
+[POST]
+~/judge
 
 ### request
 
