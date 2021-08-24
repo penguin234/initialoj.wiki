@@ -17,6 +17,19 @@ X
 | proNum | Int | O | 묶어서 리스트로 |
 | proTitle | String | O | 묶어서 리스트로 |
 
+{  
+    'problems': [  
+        {  
+            'proNum': 1,  
+            'proTitle': '더하기'  
+        },  
+        {
+            'proNum': 2,  
+            'proTitle': '빼기'  
+        },  
+    ]  
+}  
+
 
 ## One Problem
 
@@ -35,6 +48,20 @@ X
 | testCases | list | O | 밑의 두개를 묶은 리스트 |
 | inputEx | String | X | 입력예시 묶어서 리스트로 |
 | outputEx | String | X | 출력예시 묶어서 리스트로 |
+
+{  
+    'proDesc': '정수 A와 B를 입력받아 A+B 출력',
+    'testCases': [  
+        {
+            'inputEx': '1\n1',  
+            'outputEx': '2'  
+        },  
+        {  
+            'inputEx': '99\n13',  
+            'outputEx': '112'  
+        },  
+    ]  
+}  
 
 
 ## Judge
