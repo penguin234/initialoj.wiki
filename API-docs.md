@@ -17,6 +17,7 @@ X
 | proNum | Int | O | 묶어서 리스트로 |
 | proTitle | String | O | 묶어서 리스트로 |
 
+```
 {  
     'problems': [  
         {  
@@ -29,7 +30,7 @@ X
         },  
     ]  
 }  
-
+```
 
 ## One Problem
 
@@ -49,6 +50,7 @@ X
 | inputEx | String | X | 입력예시 묶어서 리스트로 |
 | outputEx | String | X | 출력예시 묶어서 리스트로 |
 
+```
 {  
     'proDesc': '정수 A와 B를 입력받아 A+B 출력',
     'testCases': [  
@@ -62,7 +64,7 @@ X
         },  
     ]  
 }  
-
+```
 
 ## Judge
 
