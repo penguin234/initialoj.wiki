@@ -23,7 +23,7 @@ X
             'proNum': 1,  
             'proTitle': '더하기'  
         },  
-        {
+        {  
             'proNum': 2,  
             'proTitle': '빼기'  
         },  
